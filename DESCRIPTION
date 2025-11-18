@@ -1,0 +1,11 @@
+Package: m6APrediction
+Title: Predict m6A Sites from DNA Sequences
+Version: 0.1.0
+Authors@R: 
+    person("Qinyan", "Zhang", email = "Qinyan.Zhang23@student.xjtu.edu.cn", role = c("aut", "cre"))
+Description: A package for predicting m6A modification sites using machine learning.
+License: MIT + file LICENSE
+Depends: randomForest
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
